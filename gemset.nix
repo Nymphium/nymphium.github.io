@@ -575,20 +575,20 @@
     source = null;
     targets = [{
       remotes = ["https://rubygems.org"];
-      sha256 = "14b0si551jim43rb2hsgl50896qvppdiw6i8pcrallzxj5p52cia";
+      sha256 = "0fyxymdalnyp57bf62580ikwnjbqw3yhd2fz5xqlww9g8v5mr1i5";
       target = "x86_64-linux-gnu";
       targetCPU = "x86_64";
       targetOS = "linux";
       type = "gem";
     } {
       remotes = ["https://rubygems.org"];
-      sha256 = "1xd2cdfjaiv0dnc0qphbxi49va52r63xlcq137q45i1lha7sl2rd";
+      sha256 = "0hhiajfqdl1rlj6k898rxigmb60cd3xw4b2slcxbqgw7yhjpyzgj";
       target = "arm64-darwin";
       targetCPU = "arm64";
       targetOS = "darwin";
       type = "gem";
     }];
-    version = "1.19.5";
+    version = "1.19.7";
   };
   octokit = {
     dependencies = ["faraday" "sawyer"];
